@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+.sms-hero-section{
+    background-image: url(../../../src//assets/herosecond-img.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* height: 506px; */
+    padding-bottom: 200px;
+    /* overflow: hidden; */
+    overflow: hidden;
+}
+/* LEFT CLOUD */
+.sms-hero-section::before {
+  content: "";
+  position: absolute;
+
+  left: 10px;              /* push outside */
+  top: 1000px;                /* visual center */
+  transform: translateY(-50%);
+
+  width: clamp(220px, 28vw, 400px);
+  height: 100%;
+
+  background: url("../../assets/cloud-left.png") no-repeat;
+  background-size: contain;
+
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* RIGHT CLOUD */
+.sms-hero-section::after {
+  content: "";
+  position: absolute;
+
+  right: 10px;            /* push outside */
+   top: 1000px;                
+  transform: translateY(-50%);
+
+  width: clamp(260px, 32vw, 400px);
+  height: 500px;
+
+  background: url("../../assets/cloud-right.png") no-repeat;
+  background-size: contain;
+
+  z-index: 0;
+  pointer-events: none;
+}
+.sms-hero-bg{
+    background-image: url(../../../src//assets/sms-hero.png);
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 605px;
+  width: 1099px;
+    position: relative;
+    object-fit: contain;
+}
+
+@media (max-width:1440px){
+    .sms-hero-bg{
+        max-width: 700px !important;
+       max-height: 400px !important;
+    }
+    .sms-shape{
+        display: none !important;
+    }
+    .sms-hero-title{
+        flex-wrap:wrap-reverse;
+        /* font-size: 30px !important; */
+    }
+    .sms-hero-section::after{
+        display: none;
+    }
+    .sms-hero-bottom-txt{
+        /* font-size: 30px !important; */
+        /* word-break: break-all; */
+    }
+}
+
+
+
+
+
+
+

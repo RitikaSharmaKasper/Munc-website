@@ -1,0 +1,58 @@
+import React, { useState } from "react";
+// import { FaArrowRightLong } from "react-icons/fa6";
+import { motion } from "framer-motion";
+import { ArrowDown } from "lucide-react";
+import SmsHomeImg from "../../assets/SmsImg/BigImg/StudentsImg.png";
+import "../HMS/HMS.css"
+import sms_hero_img from "../../../src/assets/sms-hero.png"
+import at from "../../../src/assets/at.png"
+import tm from "../../../src/assets/tm.png"
+import cm from "../../../src/assets/cm.png"
+import sms_gif from "../../../src/assets/sms-gif.gif"
+import { X, ChevronDown } from "lucide-react";
+import ContactImg from "../../../src/assets/gettouch.png"
+import Contact from '../../components/navbar/Contact'
+
+const HmsSection1 = () => {
+  const [showForm, setShowForm] = useState(false);
+  return (
+    <>
+      <div className="hms-hero-section">
+        <div style={{ paddingTop: "170px", textAlign: "center" }}>
+          <h1 className="hms-hero-title" style={{ fontFamily: '"Public Sans", sans-serif', fontWeight: "700", fontSize: "56px", display: "flex", justifyContent: "center", alignItems: "center" }}>Currently in Development <img src={sms_gif} alt="sms_gif" /></h1>
+          <p style={{ color: "#64748B", fontSize: "18px", fontWeight: "400" }}>We’re crafting a next-generation hotel management solution. <br /> Explore the features below for an early preview.</p>
+          <button
+            onClick={() => setShowForm(true)}
+            style={{ backgroundColor: "#0079FE", borderRadius: "35px", padding: "16px", fontFamily: '"Public Sans", sans-serif', color: "white", height: "52px" }}>
+            Notify Me
+          </button>
+        </div>
+        <div >
+          <div style={{ display: "flex", justifyContent: "center", paddingTop: "60px", position: "relative" }}>
+            <div className="hms-hero-bg">
+              <img className="hms-shape" src={at} alt="adm" style={{ height: "32px", position: 'absolute', left: "-140px", top: "-100px" }} />
+              <img className="hms-shape" src={tm} alt="exm" style={{ height: "32px", position: 'absolute', left: "-200px", bottom: "-20px" }} />
+              <img className="hms-shape" src={cm} alt="att" style={{ height: "32px", position: 'absolute', right: "-190px", bottom: "-60px" }} />
+            </div>
+          </div>
+        </div>
+        <div style={{ paddingTop: "100px" }}>
+          <div style={{ textAlign: "center", display: "flex", justifyContent: "center", gap: "10px", paddingBottom: "15px" }}>
+            <button style={{ fontFamily: '"Public Sans", sans-serif', backgroundColor: "#1788c071", color: "white", padding: "8px 16px", borderRadius: "25px", }}>Smarter HR </button>
+            <button style={{ fontFamily: '"Public Sans", sans-serif', backgroundColor: "#1788c071", color: "white", padding: "8px 16px", borderRadius: "25px", }}>Happier Teams</button>
+            <button style={{ fontFamily: '"Public Sans", sans-serif', backgroundColor: "#1788c071", color: "white", padding: "8px 16px", borderRadius: "25px", }}>Seamless Growth</button>
+          </div>
+          <div style={{ textAlign: 'center', display: "flex", gap: "36px", flexDirection: "column", justifyContent: 'center' }}>
+            <h1 className="hms-hero-bottom-txt" style={{ fontFamily: '"Public Sans", sans-serif', fontSize: "56px", fontWeight: "700", color: "#FFFFFF" }}>Hotel Management System</h1>
+            <p className="hms-hero-bottom-txt" style={{ fontFamily: '"Public Sans", sans-serif', fontSize: "18px", fontWeight: "400", color: "#E5F5FF" }}>With MUN-C School Management System (SMS), you can digitalize your entire school ecosystem — from Admissions to   <br /> Attendance, Exams, Fees, Transport, and Communication — all under one secure platform. Our system brings together <br /> Administrators, Teachers, Students, and Parents to make learning management simpler, faster, and more transparent. It’s <br /> time to say goodbye to paperwork and hello to smarter education management.</p>
+          </div>
+        </div>
+
+        <Contact setShowForm={setShowForm} showForm={showForm} />
+
+      </div>
+    </>
+  );
+};
+
+export default HmsSection1;
