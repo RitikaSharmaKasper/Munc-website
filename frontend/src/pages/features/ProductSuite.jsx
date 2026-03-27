@@ -5,7 +5,7 @@ import Hotel from "../../assets/products/HMS.png";
 import IMS from "../../assets/products/IMS.png";
 import SMS from "../../assets/products/SMS.png";
 import Logo from "../../assets/IMS/LOGOsmall.svg";
-
+import { useNavigate } from "react-router-dom";
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { EffectCoverflow, Navigation, Autoplay } from 'swiper/modules';
 import { FiChevronLeft, FiChevronRight } from 'react-icons/fi';
@@ -19,31 +19,39 @@ const products = [
         title: "HR Management System",
         desc: "Manage your workforce from one unified platform, Automate attendance, payroll, and HR operations with ease.",
         img: HRM,
+         products:"/products/human-resource-management-system"
     },
     {
         title: "Lead Management System",
         desc: "Bring all your leads into one unified system. Streamline tracking, follow-ups, and pipeline management.",
         img: LMS,
+        path:"/products/lead-management-system"
     },
     {
         title: "School Management System",
         desc: "Create invoices, purchase orders, and quotations while managing customers and suppliers.",
         img: SMS,
+         path:"/products/school-management-system"
+       
     },
     {
         title: "Inventory Management System",
         desc: "Track stock, generate reports, and manage inventory across locations efficiently.",
         img: IMS,
+         path:"/products/inventory-management-system"
     },
     {
         title: "Hotel Management System",
         desc: "Manage bookings, rooms, billing, and operations seamlessly.",
         img: Hotel,
+        path:"/products/hotel-management-system"
+       
     },
 ];
 
 const ProductSuite = () => {
     
+const navigate=useNavigate();
 
     return (
         <>
@@ -96,7 +104,7 @@ const ProductSuite = () => {
                                             {product.desc}
                                         </p>
                                     </div>
-                                    <span className="text-[#007AFF] font-medium cursor-pointer hover:underline" >
+                                    <span className="text-[#007AFF] font-medium cursor-pointer hover:underline" onClick={() => navigate(product.path)} >
                                         See More →
                                     </span>
                                 </div>

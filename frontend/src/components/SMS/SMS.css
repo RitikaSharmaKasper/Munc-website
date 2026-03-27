@@ -82,6 +82,31 @@
 
 
 
+/* Tablet and Mobile (768px and below) */
+@media (max-width: 768px) {
+    .sms-hero-bg {
+        margin-left: 15px;
+        margin-right: 14px;
+        max-width: 691px !important;
+        max-height:379px !important;
+        /* Optional: centering if it's smaller than the screen */
+        margin-inline: auto; 
+    }
+}
+
+/* Small Mobile (425px and below) */
+@media (max-width: 425px) {
+    .sms-hero-bg {
+        margin-left: 10px; /* Reduced margin for very small screens */
+        margin-right: 10px;
+        
+        /* On a 425px screen, 691px is too wide. 
+           Using 100% or a smaller px value prevents horizontal scrolling */
+        max-width: 100% !important; 
+        max-height: 232px !important; 
+    }
+}
+
 
 
 

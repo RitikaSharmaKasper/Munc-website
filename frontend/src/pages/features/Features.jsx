@@ -360,7 +360,7 @@ const Features = () => {
                   <img
                     src={loop}
                     alt="Loop Image"
-                    style={{ width: "600px", opacity: 0.4 }}
+                    style={{ width: "402px", opacity: 0.4 }}
                   />
                 </div>
 
